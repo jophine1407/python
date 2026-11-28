@@ -1,0 +1,28 @@
+
+--- CHUNK 1 ---
+Page 1
+ Python Programming
+Introduction
+Python is a popular programming language. It is easy to learn and understand. Python is widely
+used in Artificial Intelligence and Machine Learning.
+Python Basics
+Python supports different data types.
+Variables are used to store information.
+
+--- CHUNK 2 ---
+Variables are used to store information.
+Python supports lists, tuples and dictionaries.
+Functions help to reuse code.
+Python supports object oriented programming.
+File Handling and JSON
+File handling is used to read and write files. JSON is used to store and exchange data.
+Applications of Python
+
+--- CHUNK 3 ---
+Applications of Python
+ Python is widely used in Artificial Intelligence.
+ Machine Learning uses Python libraries.
+ Pandas is used for data analysis.
+ NumPy is used for numerical calculations.
+ Matplotlib is used for data visualization.
+ Python is also used in web development.
